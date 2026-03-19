@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --color-hvac: #3b82f6;
+  --color-electrical: #f59e0b;
+  --color-plumbing: #10b981;
+  --color-preview: #8b5cf6;
+  --color-sick: #ef4444;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f8fafc;
+}
+
+@keyframes pulse-preview {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-pulse-preview {
+  animation: pulse-preview 2s ease-in-out infinite;
+}
